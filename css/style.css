@@ -190,7 +190,7 @@ section {
 .hero {
   position: relative;
   padding: 0;
-  height: calc(100vh - 80px);
+  height: min(calc(100vh - 80px), 760px);
   min-height: 520px;
   overflow: hidden;
 }
@@ -517,14 +517,19 @@ section {
     font-size: 22px;
   }
   .hero {
-    height: calc(100vh - 64px);
+    height: min(calc(100vh - 64px), 640px);
   }
   .hero-img {
     object-position: 80% center;
   }
   .hero-text {
+    top: auto;
+    bottom: 20px;
     left: 20px;
     right: 20px;
+    padding: 24px;
+    background-color: rgba(250, 247, 241, 0.92);
+    transform: none;
   }
   .hero-title {
     font-size: 34px;
