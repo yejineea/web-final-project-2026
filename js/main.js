@@ -1,18 +1,14 @@
 // 메인 페이지: BEST 슬라이더, 소품 상세 모달
 
-// 1. Swiper 슬라이더 (화면 너비에 따라 보이는 개수 변경)
+// 1. Swiper 슬라이더
 const bestSwiper = new Swiper('.best-swiper', {
-  slidesPerView: 1.2,
-  spaceBetween: 20,
   loop: true,
   pagination: {
     el: '.swiper-pagination',
-    clickable: true,
   },
-  navigation: {
-    nextEl: '.swiper-button-next',
-    prevEl: '.swiper-button-prev',
-  },
+  // 화면 너비에 따라 한 번에 보이는 슬라이드 개수 변경
+  slidesPerView: 1.2,
+  spaceBetween: 20,
   breakpoints: {
     768: {
       slidesPerView: 2.2,
@@ -26,7 +22,7 @@ const bestSwiper = new Swiper('.best-swiper', {
 });
 
 // 2. 소품 상세 모달
-const productCards = document.querySelectorAll('.product-card');
+const cards = document.querySelectorAll('.product-card');
 const productModal = document.querySelector('#productModal');
 const productClose = document.querySelector('#productClose');
 const modalImg = document.querySelector('#modalImg');
@@ -34,32 +30,19 @@ const modalName = document.querySelector('#modalName');
 const modalPrice = document.querySelector('#modalPrice');
 const modalDesc = document.querySelector('#modalDesc');
 
-function openProductModal(event) {
-  const card = event.currentTarget;
+// 카드를 누르면 그 카드의 내용을 모달에 넣고 모달 열기
+cards.forEach(function (card) {
+  card.addEventListener('click', function () {
+    modalImg.src = card.querySelector('img').src;
+    modalName.textContent = card.querySelector('.product-name').textContent;
+    modalPrice.textContent = card.querySelector('.product-price').textContent;
+    modalDesc.textContent = card.querySelector('.product-desc').textContent;
 
-  // 누른 카드의 data- 속성 값을 모달에 넣기
-  modalImg.src = card.dataset.img;
-  modalImg.alt = card.dataset.name + ' 이미지';
-  modalName.textContent = card.dataset.name;
-  modalPrice.textContent = card.dataset.price;
-  modalDesc.textContent = card.dataset.desc;
-
-  productModal.classList.add('show');
-}
-
-function closeProductModal() {
-  productModal.classList.remove('show');
-}
-
-productCards.forEach(function (card) {
-  card.addEventListener('click', openProductModal);
+    productModal.classList.add('open');
+  });
 });
 
-productClose.addEventListener('click', closeProductModal);
-
-// 모달 바깥 어두운 영역을 눌러도 닫기
-productModal.addEventListener('click', function (event) {
-  if (event.target === productModal) {
-    closeProductModal();
-  }
+// X 버튼을 누르면 모달 닫기
+productClose.addEventListener('click', function () {
+  productModal.classList.remove('open');
 });

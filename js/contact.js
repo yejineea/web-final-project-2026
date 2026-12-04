@@ -67,13 +67,13 @@ contactForm.addEventListener('submit', function (event) {
   event.preventDefault();
 
   if (checkForm()) {
-    successModal.classList.add('show');
+    successModal.classList.add('open');
     contactForm.reset();
   }
 });
 
 function closeSuccessModal() {
-  successModal.classList.remove('show');
+  successModal.classList.remove('open');
 }
 
 successClose.addEventListener('click', closeSuccessModal);

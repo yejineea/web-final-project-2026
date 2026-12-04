@@ -234,11 +234,6 @@ section {
 .slide-price {
   color: var(--text-sub);
 }
-.best-swiper .swiper-button-prev,
-.best-swiper .swiper-button-next {
-  top: 40%;
-  color: #1a1a1a;
-}
 .best-swiper .swiper-pagination-bullet {
   background-color: var(--text);
 }
@@ -310,6 +305,9 @@ section {
   margin-top: 8px;
   font-weight: 600;
 }
+.product-desc {
+  display: none;
+}
 
 /* ===== 9. 활용법 ===== */
 .guide {
@@ -380,7 +378,7 @@ section {
   padding: 20px;
   background-color: var(--overlay);
 }
-.modal.show {
+.modal.open {
   display: flex;
 }
 .modal-box {
