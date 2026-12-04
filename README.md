@@ -78,7 +78,7 @@ function toggleTheme() {
 3. 붙어 있으면(다크모드) 버튼 글자를 `LIGHT`로, 없으면(라이트모드) `DARK`로 바꿔서 다음에 누르면 어떤 모드가 되는지 알려 줍니다.
 
 ### ④ CSS에서 클래스로 색상이 바뀌는 원리 (JS ↔ CSS 연결)
-`css/style.css`에서 색상을 모두 CSS 변수로 만들고, `:root`에는 라이트 색, `body.dark`에는 같은 이름의 변수를 다크 색으로 다시 정의했습니다.
+`css/style.css`에서 색상을 모두 CSS 변수로 만들고, `:root`에는 라이트 색, `.dark`에는 같은 이름의 변수를 다크 색으로 다시 정의했습니다.
 ```css
 :root {
   --bg: #ffffff;
@@ -87,7 +87,7 @@ function toggleTheme() {
   --btn-bg: #1a1a1a;
   ...
 }
-body.dark {
+.dark {
   --bg: #161615;
   --text: #f1eee9;
   --line: #3a3835;
@@ -101,7 +101,7 @@ body    { color: var(--text); background-color: var(--bg); transition: backgroun
 .header { background-color: var(--bg); border-bottom: 1px solid var(--line); }
 .btn    { color: var(--btn-text); background-color: var(--btn-bg); }
 ```
-JS가 `<body>`에 `dark` 클래스를 붙이면 `body.dark` 선택자가 적용되어 변수 값이 다크 색으로 바뀌고, 그 변수를 쓰는 헤더·섹션·카드·폼·모달·푸터의 색이 한 번에 바뀝니다. `body`에 `transition`을 줘서 배경과 글자색이 0.3초 동안 부드럽게 바뀝니다. 새로고침하면 `dark` 클래스가 없는 처음 상태(라이트)로 돌아갑니다.
+JS가 `<body>`에 `dark` 클래스를 붙이면 `.dark` 선택자가 적용되어 변수 값이 다크 색으로 바뀌고, 그 변수를 쓰는 헤더·섹션·카드·폼·모달·푸터의 색이 한 번에 바뀝니다. `body`에 `transition`을 줘서 배경과 글자색이 0.3초 동안 부드럽게 바뀝니다. 새로고침하면 `dark` 클래스가 없는 처음 상태(라이트)로 돌아갑니다.
 
 ## 문항 2. HTML + CSS: 반응형 영역 설명 — SHOP 상품 그리드
 
@@ -112,11 +112,12 @@ JS가 `<body>`에 `dark` 클래스를 붙이면 `body.dark` 선택자가 적용�
     <div class="section-head"> ... </div>
     <ul class="product-list">
       <li>
-        <button type="button" class="product-card" data-name="..." data-price="..." data-img="..." data-desc="...">
+        <button type="button" class="product-card">
           <img src="images/bookmark.jpg" alt="나무 책상 위 펼친 책에 꽂힌 황동 책갈피">
           <span class="product-name">BRASS BOOKMARK</span>
           <span class="product-ko">황동 책갈피</span>
           <span class="product-price">8,900원</span>
+          <span class="product-desc">황동으로 만든 책갈피입니다. ...</span>
         </button>
       </li>
       ... (총 8개)
@@ -124,7 +125,7 @@ JS가 `<body>`에 `dark` 클래스를 붙이면 `body.dark` 선택자가 적용�
   </div>
 </section>
 ```
-`ul.product-list`가 그리드 부모이고, 각 `li` 안의 `button.product-card`가 상품 카드 하나입니다.
+`ul.product-list`가 그리드 부모이고, 각 `li` 안의 `button.product-card`가 상품 카드 하나입니다. `.product-desc`(상세 설명)는 `display: none`으로 숨겨 두었다가, 카드를 누르면 `main.js`가 `querySelector`로 읽어 모달에 넣습니다.
 
 ### 미디어쿼리별 CSS 속성 변화 (`css/style.css`)
 
@@ -152,7 +153,7 @@ JS가 `<body>`에 `dark` 클래스를 붙이면 `body.dark` 선택자가 적용�
 - **PC**: `repeat(4, 1fr)`로 같은 너비의 칸 4개가 만들어져 상품이 한 줄에 4개씩 2줄로 놓입니다. 카드 사이 간격이 넓어 여유 있게 보입니다.
 - **태블릿**: `repeat(2, 1fr)`로 칸이 2개가 되어 한 줄에 2개씩 4줄이 됩니다. 화면이 좁아진 만큼 `gap`과 좌우 `padding`도 줄여 이미지가 너무 작아지지 않게 했습니다.
 - **모바일**: `1fr` 한 칸만 남아 카드가 화면 너비를 꽉 채우며 세로로 한 개씩 쌓입니다. `gap`은 `48px` 하나만 써서 위아래 간격만 남깁니다.
-- 카드 이미지는 `.product-card img { aspect-ratio: 1 / 1; object-fit: cover; }`로 어떤 화면에서도 정사각형 비율을 유지하므로 칸 너비만 바뀌고 모양은 깨지지 않습니다.
+- 상품 사진은 모두 800×800 정사각형이고 `img { max-width: 100%; }`로 칸 너비에 맞춰 줄어들기 때문에, 칸 너비만 바뀌고 모양은 깨지지 않습니다.
 
 같은 지점(768px, 1025px)에서 `js/main.js`의 Swiper `breakpoints`도 BEST 슬라이더에 보이는 상품 수를 1.2개 → 2.2개 → 3개로 바꾸고, 모바일(767px 이하)에서는 `.gnb`가 `display: none`이 되고 `.menu-btn`(햄버거)이 `display: block`으로 나타납니다.
 
