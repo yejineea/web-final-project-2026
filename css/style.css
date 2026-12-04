@@ -199,12 +199,18 @@ section {
   height: 100%;
   object-fit: cover;
 }
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0) 60%);
+}
 .hero-text {
   position: absolute;
   top: 50%;
   left: 8%;
   transform: translateY(-50%);
-  color: #1a1a1a;
+  color: #ffffff;
 }
 .hero-sub {
   font-family: var(--font-en);
@@ -223,8 +229,8 @@ section {
   font-size: 16px;
 }
 .hero .btn {
-  color: #ffffff;
-  background-color: #1a1a1a;
+  color: #1a1a1a;
+  background-color: #ffffff;
 }
 
 /* ===== 6. BEST 슬라이더 ===== */
@@ -520,7 +526,10 @@ section {
     height: min(calc(100vh - 64px), 640px);
   }
   .hero-img {
-    object-position: 80% center;
+    object-position: 55% center;
+  }
+  .hero::before {
+    display: none;
   }
   .hero-text {
     top: auto;
@@ -528,8 +537,13 @@ section {
     left: 20px;
     right: 20px;
     padding: 24px;
+    color: #1a1a1a;
     background-color: rgba(250, 247, 241, 0.92);
     transform: none;
+  }
+  .hero .btn {
+    color: #ffffff;
+    background-color: #1a1a1a;
   }
   .hero-title {
     font-size: 34px;
