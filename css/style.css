@@ -44,7 +44,7 @@ button {
   --font-en: "Montserrat", "Pretendard", sans-serif;
   --font-ko: "Pretendard", sans-serif;
 }
-body.dark {
+.dark {
   --bg: #161615;
   --bg-sub: #22211f;
   --text: #f1eee9;
@@ -165,25 +165,9 @@ section {
 }
 .menu-btn {
   display: none;
-  width: 28px;
-  height: 20px;
-  position: relative;
-}
-.menu-btn span {
-  position: absolute;
-  left: 0;
-  width: 100%;
-  height: 2px;
-  background-color: var(--text);
-}
-.menu-btn span:nth-child(1) {
-  top: 0;
-}
-.menu-btn span:nth-child(2) {
-  top: 9px;
-}
-.menu-btn span:nth-child(3) {
-  top: 18px;
+  font-size: 26px;
+  line-height: 1;
+  color: var(--text);
 }
 
 /* ===== 5. 히어로 ===== */
