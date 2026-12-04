@@ -174,26 +174,23 @@ section {
 .hero {
   position: relative;
   padding: 0;
-  height: min(calc(100vh - 80px), 760px);
-  min-height: 520px;
-  overflow: hidden;
-}
-.hero-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  display: flex;
+  align-items: center;
+  height: 720px;
+  padding-left: 8%;
+  background: url(../images/hero.jpg) no-repeat center / cover;
 }
 .hero::before {
   content: "";
   position: absolute;
-  inset: 0;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
   background: linear-gradient(90deg, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0) 60%);
 }
 .hero-text {
-  position: absolute;
-  top: 50%;
-  left: 8%;
-  transform: translateY(-50%);
+  position: relative;
   color: #ffffff;
 }
 .hero-sub {
@@ -220,10 +217,6 @@ section {
 /* ===== 6. BEST 슬라이더 ===== */
 .best-swiper {
   padding-bottom: 56px;
-}
-.best-swiper .swiper-slide img {
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
 }
 .slide-rank {
   margin-top: 20px;
@@ -294,13 +287,11 @@ section {
   text-align: left;
 }
 .product-card img {
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
   margin-bottom: 20px;
-  transition: transform 0.3s;
+  transition: opacity 0.3s;
 }
 .product-card:hover img {
-  transform: scale(1.03);
+  opacity: 0.8;
 }
 .product-name {
   display: block;
@@ -379,7 +370,10 @@ section {
 .modal {
   display: none;
   position: fixed;
-  inset: 0;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
   z-index: 100;
   align-items: center;
   justify-content: center;
@@ -393,8 +387,6 @@ section {
   position: relative;
   width: 100%;
   max-width: 760px;
-  max-height: 90vh;
-  overflow-y: auto;
   background-color: var(--bg);
 }
 .modal-close {
@@ -410,8 +402,6 @@ section {
 }
 .modal-img {
   width: 50%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
 }
 .modal-text {
   flex: 1;
@@ -507,23 +497,21 @@ section {
     font-size: 22px;
   }
   .hero {
-    height: min(calc(100vh - 64px), 640px);
-  }
-  .hero-img {
-    object-position: 55% center;
+    height: 600px;
+    background-position: 55% center;
   }
   .hero::before {
     display: none;
   }
+  .hero {
+    align-items: flex-end;
+    padding: 20px;
+  }
   .hero-text {
-    top: auto;
-    bottom: 20px;
-    left: 20px;
-    right: 20px;
+    width: 100%;
     padding: 24px;
     color: #1a1a1a;
     background-color: rgba(250, 247, 241, 0.92);
-    transform: none;
   }
   .hero .btn {
     color: #ffffff;
@@ -620,16 +608,12 @@ section {
   outline: none;
   border-color: var(--text);
 }
-.form-row textarea {
-  resize: vertical;
-}
 .form-row.invalid input,
 .form-row.invalid select,
 .form-row.invalid textarea {
   border-color: var(--error);
 }
 .error-msg {
-  min-height: 20px;
   margin-top: 6px;
   font-size: 13px;
   color: var(--error);
