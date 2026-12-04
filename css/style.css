@@ -606,15 +606,19 @@ section {
   outline: none;
   border-color: var(--text);
 }
-.form-row.invalid input,
-.form-row.invalid select,
-.form-row.invalid textarea {
-  border-color: var(--error);
-}
-.error-msg {
+.msg {
+  display: none;
   margin-top: 6px;
   font-size: 13px;
   color: var(--error);
+}
+.error input,
+.error select,
+.error textarea {
+  border-color: var(--error);
+}
+.error .msg {
+  display: block;
 }
 .submit-btn {
   width: 100%;

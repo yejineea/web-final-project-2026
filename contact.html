@@ -47,20 +47,20 @@
           </dl>
         </div>
 
-        <form class="contact-form" id="contactForm" novalidate>
-          <div class="form-row">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row" id="nameRow">
             <label for="userName">이름 <span class="required">*</span></label>
             <input type="text" id="userName" name="userName" placeholder="이름을 입력해 주세요">
-            <p class="error-msg" id="nameError"></p>
+            <p class="msg">이름을 입력해 주세요.</p>
           </div>
 
-          <div class="form-row">
+          <div class="form-row" id="emailRow">
             <label for="userEmail">이메일 <span class="required">*</span></label>
             <input type="email" id="userEmail" name="userEmail" placeholder="example@email.com">
-            <p class="error-msg" id="emailError"></p>
+            <p class="msg" id="emailMsg">이메일을 입력해 주세요.</p>
           </div>
 
-          <div class="form-row">
+          <div class="form-row" id="typeRow">
             <label for="inquiryType">문의 유형 <span class="required">*</span></label>
             <select id="inquiryType" name="inquiryType">
               <option value="">문의 유형을 선택해 주세요</option>
@@ -69,16 +69,16 @@
               <option value="group">단체 주문</option>
               <option value="etc">기타</option>
             </select>
-            <p class="error-msg" id="typeError"></p>
+            <p class="msg">문의 유형을 선택해 주세요.</p>
           </div>
 
-          <div class="form-row">
+          <div class="form-row" id="messageRow">
             <label for="message">문의 내용 <span class="required">*</span></label>
-            <textarea id="message" name="message" rows="6" placeholder="문의 내용을 10자 이상 입력해 주세요"></textarea>
-            <p class="error-msg" id="messageError"></p>
+            <textarea id="message" name="message" rows="6" placeholder="궁금한 점을 자유롭게 적어 주세요"></textarea>
+            <p class="msg">문의 내용을 입력해 주세요.</p>
           </div>
 
-          <button type="submit" class="btn submit-btn">SEND</button>
+          <button type="button" class="btn submit-btn" id="sendBtn">SEND</button>
         </form>
       </div>
     </section>
@@ -98,7 +98,7 @@
   </footer>
 
   <!-- 전송 성공 모달 -->
-  <div class="modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+  <div class="modal" id="successModal">
     <div class="modal-box modal-success">
       <button type="button" class="modal-close" id="successClose" aria-label="닫기">&times;</button>
       <p class="success-label">THANK YOU</p>
