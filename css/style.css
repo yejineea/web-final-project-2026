@@ -562,3 +562,117 @@ section {
     padding: 28px 24px 36px;
   }
 }
+
+/* ===== 14. 문의하기 페이지 ===== */
+.contact-inner {
+  display: flex;
+  gap: 100px;
+}
+.contact-intro {
+  width: 36%;
+}
+.contact-lead {
+  margin: 20px 0 40px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+.contact-info dt {
+  font-family: var(--font-en);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--point);
+}
+.contact-info dd {
+  margin-bottom: 20px;
+  color: var(--text-sub);
+}
+.contact-form {
+  flex: 1;
+}
+.form-row {
+  margin-bottom: 28px;
+}
+.form-row label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.required {
+  color: var(--point);
+}
+.form-row input,
+.form-row select,
+.form-row textarea {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  background-color: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 0;
+}
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+  outline: none;
+  border-color: var(--text);
+}
+.form-row textarea {
+  resize: vertical;
+}
+.form-row.invalid input,
+.form-row.invalid select,
+.form-row.invalid textarea {
+  border-color: var(--error);
+}
+.error-msg {
+  min-height: 20px;
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--error);
+}
+.submit-btn {
+  width: 100%;
+  padding: 18px;
+}
+
+/* 성공 모달 */
+.modal-success {
+  max-width: 420px;
+  padding: 56px 36px 40px;
+  text-align: center;
+}
+.success-label {
+  font-family: var(--font-en);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  color: var(--point);
+}
+.success-title {
+  margin: 12px 0 8px;
+  font-size: 22px;
+}
+.success-desc {
+  margin-bottom: 32px;
+  color: var(--text-sub);
+}
+
+@media (max-width: 1024px) {
+  .contact-inner {
+    gap: 56px;
+  }
+}
+
+@media (max-width: 767px) {
+  .contact-inner {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .contact-intro {
+    width: 100%;
+  }
+  .contact-lead {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="북적북적 문의하기 페이지입니다. 상품, 배송, 단체 주문 등 궁금한 점을 남겨 주세요.">
+  <meta name="keywords" content="북적북적, 문의하기, 독서 소품, 단체 주문">
+  <title>문의하기 | 북적북적 BOOKJEOK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&amp;display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 공통 헤더 -->
+  <header class="header">
+    <div class="header-inner">
+      <h1 class="logo">
+        <a href="index.html">BOOKJEOK<span class="logo-ko">북적북적</span></a>
+      </h1>
+      <nav class="gnb" id="gnb" aria-label="주 메뉴">
+        <ul class="gnb-list">
+          <li><a href="index.html#best">BEST</a></li>
+          <li><a href="index.html#story">STORY</a></li>
+          <li><a href="index.html#shop">SHOP</a></li>
+          <li><a href="index.html#guide">GUIDE</a></li>
+          <li><a href="contact.html" aria-current="page">CONTACT</a></li>
+        </ul>
+      </nav>
+      <div class="header-util">
+        <button type="button" class="theme-btn" id="themeBtn" aria-label="다크모드 전환">DARK</button>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-controls="gnb">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact">
+      <div class="container contact-inner">
+        <div class="contact-intro">
+          <h2 class="section-title">CONTACT</h2>
+          <p class="contact-lead">궁금한 점을 남겨 주시면<br>영업일 기준 1~2일 안에 답장 드릴게요.</p>
+          <dl class="contact-info">
+            <dt>EMAIL</dt>
+            <dd>hello@bookjeok.kr</dd>
+            <dt>HOURS</dt>
+            <dd>평일 10:00 - 17:00 (점심 12:30 - 13:30)</dd>
+          </dl>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="userName">이름 <span class="required">*</span></label>
+            <input type="text" id="userName" name="userName" placeholder="이름을 입력해 주세요">
+            <p class="error-msg" id="nameError"></p>
+          </div>
+
+          <div class="form-row">
+            <label for="userEmail">이메일 <span class="required">*</span></label>
+            <input type="email" id="userEmail" name="userEmail" placeholder="example@email.com">
+            <p class="error-msg" id="emailError"></p>
+          </div>
+
+          <div class="form-row">
+            <label for="inquiryType">문의 유형 <span class="required">*</span></label>
+            <select id="inquiryType" name="inquiryType">
+              <option value="">문의 유형을 선택해 주세요</option>
+              <option value="product">상품 문의</option>
+              <option value="delivery">배송 문의</option>
+              <option value="group">단체 주문</option>
+              <option value="etc">기타</option>
+            </select>
+            <p class="error-msg" id="typeError"></p>
+          </div>
+
+          <div class="form-row">
+            <label for="message">문의 내용 <span class="required">*</span></label>
+            <textarea id="message" name="message" rows="6" placeholder="문의 내용을 10자 이상 입력해 주세요"></textarea>
+            <p class="error-msg" id="messageError"></p>
+          </div>
+
+          <button type="submit" class="btn submit-btn">SEND</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 공통 푸터 -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-logo">BOOKJEOK</p>
+      <ul class="footer-info">
+        <li>상호 : 북적북적 (가상 브랜드)</li>
+        <li>운영시간 : 평일 10:00 - 17:00</li>
+        <li>이메일 : hello@bookjeok.kr</li>
+      </ul>
+      <p class="copyright">&copy; 2026 BOOKJEOK. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- 전송 성공 모달 -->
+  <div class="modal" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+    <div class="modal-box modal-success">
+      <button type="button" class="modal-close" id="successClose" aria-label="닫기">&times;</button>
+      <p class="success-label">THANK YOU</p>
+      <h3 class="success-title" id="successTitle">문의가 접수되었어요</h3>
+      <p class="success-desc">남겨 주신 이메일로 빠르게 답장 드릴게요.</p>
+      <button type="button" class="btn" id="successOk">확인</button>
+    </div>
+  </div>
+
+  <script src="js/common.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
