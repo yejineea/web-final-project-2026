@@ -15,7 +15,7 @@
 1. 히어로: 책과 소품 사진 + "책 읽는 시간이 북적북적" + 구경하기 버튼
 2. 인기 소품: 슬라이더
 3. 브랜드 이야기: 이미지와 글 좌우 배치
-4. 전체 소품: 카드 그리드 (책갈피, 북커버, 독서노트, 북램프), 누르면 상세 모달
+4. 전체 소품: 카드 그리드 (책갈피, 북커버, 독서노트, 무드램프), 누르면 상세 모달
 5. 북적북적 활용법: 고르기 → 꾸미기 → 기록하기 순서형 구성
 
 ### contact.html
@@ -44,7 +44,7 @@ css/style.css     리셋, 색상 변수(라이트/다크), 레이아웃, 반응�
 js/common.js      두 페이지 공통: 다크모드 토글, 햄버거 메뉴
 js/main.js        메인: Swiper 슬라이더, 소품 상세 모달
 js/contact.js     문의하기: 폼 검증, 전송 성공 모달
-images/           상품·배너 이미지 (SVG)
+images/           상품·배너 사진 (JPG, 출처는 맨 아래)
 ```
 
 ## 문항 1. JavaScript: 다크모드 토글 흐름
@@ -113,9 +113,9 @@ JS가 `<body>`에 `dark` 클래스를 붙이면 `body.dark` 선택자가 적용�
     <ul class="product-list">
       <li>
         <button type="button" class="product-card" data-name="..." data-price="..." data-img="..." data-desc="...">
-          <img src="images/bookmark.svg" alt="원목 책갈피 두 개">
-          <span class="product-name">WOOD BOOKMARK SET</span>
-          <span class="product-ko">원목 책갈피 세트</span>
+          <img src="images/bookmark.jpg" alt="나무 책상 위 펼친 책에 꽂힌 황동 책갈피">
+          <span class="product-name">BRASS BOOKMARK</span>
+          <span class="product-ko">황동 책갈피</span>
           <span class="product-price">8,900원</span>
         </button>
       </li>
@@ -155,3 +155,21 @@ JS가 `<body>`에 `dark` 클래스를 붙이면 `body.dark` 선택자가 적용�
 - 카드 이미지는 `.product-card img { aspect-ratio: 1 / 1; object-fit: cover; }`로 어떤 화면에서도 정사각형 비율을 유지하므로 칸 너비만 바뀌고 모양은 깨지지 않습니다.
 
 같은 지점(768px, 1025px)에서 `js/main.js`의 Swiper `breakpoints`도 BEST 슬라이더에 보이는 상품 수를 1.2개 → 2.2개 → 3개로 바꾸고, 모바일(767px 이하)에서는 `.gnb`가 `display: none`이 되고 `.menu-btn`(햄버거)이 `display: block`으로 나타납니다.
+
+---
+
+# 사진 출처
+모든 사진은 [Unsplash](https://unsplash.com/license)에서 무료 라이선스(Unsplash License)로 사용했습니다.
+
+| 파일 | 사용 위치 | 사진 | 작가 |
+|---|---|---|---|
+| images/hero.jpg | 히어로 | [A person laying in bed reading a book](https://unsplash.com/photos/W5AObJgDNug) | Annie Spratt |
+| images/story.jpg | 브랜드 이야기 | [Opened book on brown textile](https://unsplash.com/photos/ahoVacMUrj8) | Annie Spratt |
+| images/bookmark.jpg | BRASS BOOKMARK | [A book with a bookmark and glasses on a wooden table](https://unsplash.com/photos/UmdsB0eousQ) | COPPERTIST WU |
+| images/bookcover.jpg | LINEN BOOK COVER | [White and brown book on white textile](https://unsplash.com/photos/IHZYwmTGnUc) | Judith Frietsch |
+| images/note.jpg | READING NOTE | [A person writing on a notebook with a pen](https://unsplash.com/photos/5VplEcYvMrE) | Nubelson Fernandes |
+| images/lamp.jpg | MINI MOOD LAMP | [Stack of books with a small lamp](https://unsplash.com/photos/ugtHZnspaVs) | Jason Leung |
+| images/shelf.jpg | WOOD MINI SHELF | [A wooden shelf with a lamp and books on it](https://unsplash.com/photos/i_V6n5pm7y0) | Jonathan Bottoms |
+| images/sticker.jpg | INDEX STICKER | [Stack of papers marked with colorful sticky tabs](https://unsplash.com/photos/81ikZZG7_AA) | Tanja Tepavac |
+| images/tote.jpg | LEATHER BOOK TOTE | [A brown purse next to an open book](https://unsplash.com/photos/Fb-EW6vkOn0) | Ivan Kazlouskij |
+| images/mug.jpg | READING MUG | [Stack of books with a cup of coffee](https://unsplash.com/photos/RH-WY45Y0l0) | Abhishek Tiwari |
