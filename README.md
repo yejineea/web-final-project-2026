@@ -44,7 +44,7 @@ css/style.css     리셋, 색상 변수(라이트/다크), 레이아웃, 반응�
 js/common.js      두 페이지 공통: 다크모드 토글, 햄버거 메뉴
 js/main.js        메인: Swiper 슬라이더, 소품 상세 모달
 js/contact.js     문의하기: 폼 검증, 전송 성공 모달
-images/           상품·배너 사진 (JPG·PNG, 출처는 맨 아래)
+images/           상품·배너 사진 (JPG·PNG)
 ```
 
 ## 문항 1. JavaScript: 다크모드 토글 흐름
@@ -156,21 +156,3 @@ JS가 `<body>`에 `dark` 클래스를 붙이면 `.dark` 선택자가 적용되�
 - 상품 사진은 모두 800×800 정사각형이고 `img { max-width: 100%; }`로 칸 너비에 맞춰 줄어들기 때문에, 칸 너비만 바뀌고 모양은 깨지지 않습니다.
 
 같은 지점(768px, 1025px)에서 `js/main.js`의 Swiper `breakpoints`도 BEST 슬라이더에 보이는 상품 수를 1.2개 → 2.2개 → 3개로 바꾸고, 모바일(767px 이하)에서는 `.gnb`가 `display: none`이 되고 `.menu-btn`(햄버거)이 `display: block`으로 나타납니다.
-
----
-
-# 사진 출처
-JPG 사진은 [Unsplash](https://unsplash.com/license)에서 무료 라이선스(Unsplash License)로 사용했습니다. PNG 사진은 상품 분위기에 맞게 새로 바꾼 이미지입니다.
-
-| 파일 | 사용 위치 | 사진 | 작가 |
-|---|---|---|---|
-| images/hero.jpg | 히어로 | [A person laying in bed reading a book](https://unsplash.com/photos/W5AObJgDNug) | Annie Spratt |
-| images/story.jpg | 브랜드 이야기 | [Opened book on brown textile](https://unsplash.com/photos/ahoVacMUrj8) | Annie Spratt |
-| images/bookmark.png | BLUE PRINT BOOKMARK | - | - |
-| images/bookcover.png | LACE BOOK COVER | - | - |
-| images/note.jpg | READING NOTE | [A person writing on a notebook with a pen](https://unsplash.com/photos/5VplEcYvMrE) | Nubelson Fernandes |
-| images/lamp.png | GREEN DESK LAMP | - | - |
-| images/shelf.jpg | WOOD MINI SHELF | [A wooden shelf with a lamp and books on it](https://unsplash.com/photos/i_V6n5pm7y0) | Jonathan Bottoms |
-| images/sticker.png | INDEX STICKER | - | - |
-| images/tote.jpg | LEATHER BOOK TOTE | [A brown purse next to an open book](https://unsplash.com/photos/Fb-EW6vkOn0) | Ivan Kazlouskij |
-| images/mug.png | READING MUG | - | - |
