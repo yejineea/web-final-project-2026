@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="북적북적은 책 읽는 시간을 더 즐겁게 해주는 책갈피, 북커버, 독서노트, 데스크 램프 등 독서 소품을 판매하는 쇼핑몰입니다.">
+  <meta name="keywords" content="북적북적, 독서 소품, 책갈피, 북커버, 독서노트, 데스크 램프">
+  <title>북적북적 BOOKJEOK | 책 읽는 시간이 북적북적</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&amp;display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 공통 헤더 -->
+  <header class="header">
+    <div class="header-inner">
+      <h1 class="logo">
+        <a href="index.html">BOOKJEOK<span class="logo-ko">북적북적</span></a>
+      </h1>
+      <nav class="gnb" id="gnb" aria-label="주 메뉴">
+        <ul class="gnb-list">
+          <li><a href="index.html#best">BEST</a></li>
+          <li><a href="index.html#about">ABOUT</a></li>
+          <li><a href="index.html#shop">SHOP</a></li>
+          <li><a href="index.html#guide">GUIDE</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </nav>
+      <div class="header-util">
+        <button type="button" class="theme-btn" id="themeBtn" aria-label="다크모드 전환">DARK</button>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="메뉴 열기">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. 히어로 -->
+    <section class="hero" id="hero">
+      <div class="hero-text">
+        <p class="hero-sub">READING OBJECT SHOP</p>
+        <h2 class="hero-title">책 읽는 시간이<br>북적북적</h2>
+        <p class="hero-desc">책갈피 하나, 램프 하나로 달라지는 독서 시간.<br>북적북적이 고른 소품을 만나보세요.</p>
+        <a href="#shop" class="btn">구경하기</a>
+      </div>
+    </section>
+
+    <!-- 2. 인기 소품 (Swiper 슬라이더) -->
+    <section class="best" id="best">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">BEST</h2>
+          <p class="section-desc">이번 주 가장 많이 담긴 소품</p>
+        </div>
+        <div class="swiper best-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="images/lamp.png" alt="쌓인 책과 펼친 노트 옆에 놓인 초록 유리 갓 스탠드">
+              <p class="slide-rank">01</p>
+              <h3 class="slide-name">GREEN DESK LAMP</h3>
+              <p class="slide-price">24,000원</p>
+            </div>
+            <div class="swiper-slide">
+              <img src="images/bookmark.png" alt="파란 풍경 그림이 인쇄된 종이 책갈피 네 장">
+              <p class="slide-rank">02</p>
+              <h3 class="slide-name">BLUE PRINT BOOKMARK</h3>
+              <p class="slide-price">8,900원</p>
+            </div>
+            <div class="swiper-slide">
+              <img src="images/note.jpg" alt="펜으로 독서노트에 기록하는 모습">
+              <p class="slide-rank">03</p>
+              <h3 class="slide-name">READING NOTE</h3>
+              <p class="slide-price">12,000원</p>
+            </div>
+            <div class="swiper-slide">
+              <img src="images/bookcover.png" alt="하얀 꽃 레이스 북커버를 씌운 책">
+              <p class="slide-rank">04</p>
+              <h3 class="slide-name">LACE BOOK COVER</h3>
+              <p class="slide-price">18,000원</p>
+            </div>
+            <div class="swiper-slide">
+              <img src="images/sticker.png" alt="펼친 책 페이지에 붙인 여러 색 인덱스 스티커">
+              <p class="slide-rank">05</p>
+              <h3 class="slide-name">INDEX STICKER</h3>
+              <p class="slide-price">4,500원</p>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 브랜드 이야기 -->
+    <section class="story" id="about">
+      <div class="container story-inner">
+        <img class="story-img" src="images/story.jpg" alt="구겨진 리넨 천 위에 펼쳐진 오래된 책">
+        <div class="story-text">
+          <p class="story-label">ABOUT US</p>
+          <h2 class="story-title">한 페이지를 더 넘기고 싶은 시간을 만듭니다</h2>
+          <p>북적북적은 '책을 더 자주, 더 즐겁게 읽는 방법'을 고민하는 작은 소품 가게입니다. 읽던 곳을 표시하는 책갈피, 들고 다니기 좋은 북커버, 밤에도 눈이 편한 데스크 램프처럼 독서를 돕는 물건만 골라 소개합니다.</p>
+          <p>모든 소품은 직접 써 보고, 일주일 이상 책과 함께 지내 본 뒤에 판매를 결정합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 전체 소품 (카드 그리드 + 상세 모달) -->
+    <section class="shop" id="shop">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">SHOP</h2>
+          <p class="section-desc">소품을 누르면 자세한 설명을 볼 수 있어요</p>
+        </div>
+        <ul class="product-list">
+          <li>
+            <button type="button" class="product-card">
+              <img src="images/bookmark.png" alt="파란 풍경 그림이 인쇄된 종이 책갈피 네 장">
+              <span class="product-name">BLUE PRINT BOOKMARK</span>
+              <span class="product-ko">블루 일러스트 책갈피</span>
+              <span class="product-price">8,900원</span>
+              <span class="product-desc">유럽 항구와 건물 풍경을 파란 판화 느낌으로 담은 종이 책갈피 4종 세트입니다. 도톰한 종이로 만들어 오래 꽂아 두어도 쉽게 구겨지지 않아요.</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="product-card">
+              <img src="images/bookcover.png" alt="하얀 꽃 레이스 북커버를 씌운 책">
+              <span class="product-name">LACE BOOK COVER</span>
+              <span class="product-ko">레이스 북커버</span>
+              <span class="product-price">18,000원</span>
+              <span class="product-desc">작은 꽃무늬 레이스 원단으로 만든 북커버입니다. 신국판 크기까지 맞고, 방울 장식이 달린 끈 책갈피 두 줄이 함께 달려 있습니다.</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="product-card">
+              <img src="images/note.jpg" alt="펜으로 독서노트에 기록하는 모습">
+              <span class="product-name">READING NOTE</span>
+              <span class="product-ko">독서노트</span>
+              <span class="product-price">12,000원</span>
+              <span class="product-desc">책 제목, 읽은 날짜, 기억하고 싶은 문장을 적을 수 있는 독서 기록 노트입니다. 책 50권을 기록할 수 있어요.</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="product-card">
+              <img src="images/lamp.png" alt="쌓인 책과 펼친 노트 옆에 놓인 초록 유리 갓 스탠드">
+              <span class="product-name">GREEN DESK LAMP</span>
+              <span class="product-ko">그린 데스크 램프</span>
+              <span class="product-price">24,000원</span>
+              <span class="product-desc">초록 유리 갓과 황동 받침으로 만든 클래식 스탠드입니다. 줄을 당겨 켜고 끄며, 갓이 빛을 아래로 모아 줘서 밤에 책을 읽어도 눈이 편해요.</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="product-card">
+              <img src="images/shelf.jpg" alt="원목 미니 책꽂이에 꽂힌 책들">
+              <span class="product-name">WOOD MINI SHELF</span>
+              <span class="product-ko">원목 미니 책꽂이</span>
+              <span class="product-price">22,000원</span>
+              <span class="product-desc">책상 위에 올려 두는 원목 미니 책꽂이입니다. 요즘 읽는 책 15권 정도를 꽂아 두기 좋고, 양 끝이 살짝 올라와 책이 쓰러지지 않아요.</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="product-card">
+              <img src="images/sticker.png" alt="펼친 책 페이지에 붙인 여러 색 인덱스 스티커">
+              <span class="product-name">INDEX STICKER</span>
+              <span class="product-ko">인덱스 스티커</span>
+              <span class="product-price">4,500원</span>
+              <span class="product-desc">반투명 종이로 만든 10가지 색 인덱스 스티커입니다. 스티커에 단어나 메모를 적어 둘 수 있고, 떼었다 붙여도 책에 자국이 남지 않아요.</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="product-card">
+              <img src="images/tote.jpg" alt="의자 위 갈색 가죽 토트백과 펼친 책">
+              <span class="product-name">LEATHER BOOK TOTE</span>
+              <span class="product-ko">가죽 북 토트백</span>
+              <span class="product-price">39,000원</span>
+              <span class="product-desc">두꺼운 책 두세 권도 넉넉히 들어가는 소가죽 토트백입니다. 안쪽 포켓에 책갈피와 펜을 따로 넣을 수 있어요.</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="product-card">
+              <img src="images/mug.png" alt="쌓인 책 모양으로 만든 세라믹 머그에 커피를 붓는 모습">
+              <span class="product-name">READING MUG</span>
+              <span class="product-ko">리딩 머그</span>
+              <span class="product-price">14,000원</span>
+              <span class="product-desc">책 다섯 권을 쌓아 올린 모양의 250ml 세라믹 머그입니다. 책상 위 책들 사이에 두어도 잘 어울려요.</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. 북적북적 활용법 -->
+    <section class="guide" id="guide">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">GUIDE</h2>
+          <p class="section-desc">북적북적 소품으로 독서 시간 채우기</p>
+        </div>
+        <ol class="guide-list">
+          <li class="guide-item">
+            <span class="guide-num">STEP 01</span>
+            <h3 class="guide-title">고르기</h3>
+            <p>오늘 읽을 책에 어울리는 북커버와 책갈피를 골라요.</p>
+          </li>
+          <li class="guide-item">
+            <span class="guide-num">STEP 02</span>
+            <h3 class="guide-title">꾸미기</h3>
+            <p>인덱스 스티커로 마음에 드는 문장을 표시해요.</p>
+          </li>
+          <li class="guide-item">
+            <span class="guide-num">STEP 03</span>
+            <h3 class="guide-title">기록하기</h3>
+            <p>다 읽은 책은 독서노트에 한 줄 감상과 함께 남겨요.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- 공통 푸터 -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-logo">BOOKJEOK</p>
+      <ul class="footer-info">
+        <li>상호 : 북적북적</li>
+        <li>고객센터 : 평일 10:00 - 17:00</li>
+        <li>이메일 : hello@bookjeok.kr</li>
+      </ul>
+      <p class="copyright">&copy; 2026 BOOKJEOK. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- 소품 상세 모달 -->
+  <div class="modal" id="productModal">
+    <div class="modal-box modal-product">
+      <button type="button" class="modal-close" id="productClose" aria-label="닫기">&times;</button>
+      <img class="modal-img" id="modalImg" src="images/bookmark.png" alt="선택한 소품 이미지">
+      <div class="modal-text">
+        <h3 class="modal-name" id="modalName">상품명</h3>
+        <p class="modal-price" id="modalPrice">가격</p>
+        <p class="modal-desc" id="modalDesc">상품 설명</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
